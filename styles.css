@@ -1,0 +1,155 @@
+/* General styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f7f8fa;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 1.2rem;
+}
+
+select {
+    padding: 10px;
+    font-size: 1rem;
+    width: 200px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #fafafa;
+    margin-top: 10px;
+}
+
+.chapter-list {
+    margin-top: 20px;
+    text-align: left;
+}
+
+/* Chapter item styles */
+.chapter-item {
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    margin: 10px 0;
+    padding: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.chapter-item h3 {
+    margin: 0;
+    font-size: 1.3rem;
+    color: #333;
+}
+
+.checkbox-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-options input {
+    display: none;
+}
+
+.checkbox-options label {
+    position: relative;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+    cursor: pointer;
+    padding-left: 30px;
+}
+
+.checkbox-options label:before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border: 2px solid #007B7F;
+    border-radius: 5px;
+    transition: background-color 0.3s, border 0.3s;
+}
+
+.checkbox-options input:checked + label:before {
+    background-color: #007B7F;
+    border-color: #007B7F;
+}
+
+.checkbox-options input:checked + label {
+    color: #007B7F;
+}
+
+.checkbox-options input:checked + label:after {
+    content: "✔";
+    position: absolute;
+    left: 5px;
+    top: 0;
+    color: white;
+    font-size: 18px;
+}
+
+/* Mark All Button */
+.mark-all-btn {
+    background-color: #007B7F;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.mark-all-btn:hover {
+    background-color: #005f5f;
+}
+
+/* Chemistry Subsections */
+.subsection {
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #e9f5f5;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #007B7F;
+}
+
+.subsection:hover {
+    background-color: #d1e6e6;
+}
+
+.subsection-content {
+    display: none;
+    padding-left: 20px;
+    padding-top: 10px;
+}
+
+/* Adding a smooth transition */
+.subsection-content.show {
+    display: block;
+    transition: all 0.3s ease;
+}
